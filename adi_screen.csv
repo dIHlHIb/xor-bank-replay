@@ -1,0 +1,5 @@
+size,lanes,end_eligible,requests,modulo_rounds,padded_modulo_rounds,folded_arbiter_rounds,end_or_arbiter_rounds
+128,32,2268,2268,37422,2268,3276,3276
+128,30,0,756,11718,756,756,756
+200,32,3564,7128,32076,7128,14099,14099
+200,6,0,1188,1782,1188,1364,1364
